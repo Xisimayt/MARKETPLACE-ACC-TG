@@ -1,0 +1,24 @@
+# Установить окончания строк для всех файлов
+* text=auto
+
+# Bash скрипты должны иметь LF (Unix стиль)
+*.sh text eol=lf
+
+# Python файлы
+*.py text eol=lf
+
+# Конфигурационные файлы
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
+# Docker файлы
+Dockerfile text eol=lf
+.dockerignore text eol=lf
+
+# Git файлы
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
